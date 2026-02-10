@@ -1,0 +1,8 @@
+Este es otro facil, nos muestran un login, ponemos el tipico payload
+```
+' or 1=1;
+```
+y accedemos. En el codigo fuente esta la flag
+```
+picoCTF{L00k5_l1k3_y0u_solv3d_it_9b0a4e21}
+```
